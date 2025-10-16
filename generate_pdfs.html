@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Generator for Layout Files</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #1f4e79;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .instructions {
+            background-color: #e8f4fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #1f4e79;
+        }
+        
+        .layout-link {
+            display: block;
+            background-color: #2c5aa0;
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin: 10px 0;
+            text-align: center;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        
+        .layout-link:hover {
+            background-color: #1f4e79;
+        }
+        
+        .note {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .step {
+            background-color: #f8f9fa;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border-left: 3px solid #ffd700;
+        }
+        
+        .step-number {
+            font-weight: bold;
+            color: #1f4e79;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>California Website Layout PDF Generator</h1>
+        
+        <div class="instructions">
+            <h3>📋 Instructions for Generating PDFs</h3>
+            <p>Click the links below to open each layout in a new tab, then use your browser's print function to save as PDF:</p>
+        </div>
+        
+        <div class="step">
+            <span class="step-number">Step 1:</span> Click "Layout #1 - Home Page" below
+        </div>
+        
+        <a href="layout_1_home_page.html" target="_blank" class="layout-link">
+            📄 Layout #1 - Home Page Template
+        </a>
+        
+        <div class="step">
+            <span class="step-number">Step 2:</span> Click "Layout #2 - Interior Page" below
+        </div>
+        
+        <a href="layout_2_interior_page.html" target="_blank" class="layout-link">
+            📄 Layout #2 - Interior Page Template
+        </a>
+        
+        <div class="step">
+            <span class="step-number">Step 3:</span> For each opened layout:
+        </div>
+        
+        <div class="note">
+            <h4>🖨️ How to Convert to PDF:</h4>
+            <ol>
+                <li><strong>Open the layout</strong> in a new browser tab (click the links above)</li>
+                <li><strong>Press Ctrl+P</strong> (or Cmd+P on Mac) to open print dialog</li>
+                <li><strong>Select "Save as PDF"</strong> as the destination</li>
+                <li><strong>Choose "More settings"</strong> and set:
+                    <ul>
+                        <li>Margins: Minimum</li>
+                        <li>Scale: 100%</li>
+                        <li>Options: Check "Background graphics"</li>
+                    </ul>
+                </li>
+                <li><strong>Click "Save"</strong> and name your files:
+                    <ul>
+                        <li><code>Layout_1_Home_Page.pdf</code></li>
+                        <li><code>Layout_2_Interior_Page.pdf</code></li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+        
+        <div class="note">
+            <h4>📝 Submission Notes:</h4>
+            <ul>
+                <li>Each PDF should show the complete layout with all semantic elements clearly labeled</li>
+                <li>Make sure the California color scheme (#1f4e79, #2c5aa0, #ffd700) is visible</li>
+                <li>Verify that all placeholders for header, nav, section, and aside elements are clearly denoted</li>
+                <li>Save both PDFs in a location you can easily access for submission</li>
+            </ul>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px; padding: 20px; background-color: #d4edda; border-radius: 8px;">
+            <h3 style="color: #155724; margin: 0;">✅ Ready to Submit!</h3>
+            <p style="color: #155724; margin: 10px 0 0 0;">Once you have both PDFs, you're ready to submit your layout task.</p>
+        </div>
+    </div>
+</body>
+</html>

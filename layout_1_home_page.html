@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout #1 - Home Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .layout-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border: 2px solid #333;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .layout-header {
+            background-color: #1f4e79;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 3px solid #ffd700;
+        }
+        
+        .layout-nav {
+            background-color: #2c5aa0;
+            padding: 15px;
+            border-bottom: 2px solid #333;
+        }
+        
+        .layout-main {
+            display: flex;
+            min-height: 500px;
+        }
+        
+        .layout-section {
+            flex: 2;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-right: 2px solid #ddd;
+        }
+        
+        .layout-aside {
+            flex: 1;
+            padding: 20px;
+            background-color: #e8f4fd;
+        }
+        
+        .placeholder {
+            background-color: #ddd;
+            border: 2px dashed #666;
+            padding: 20px;
+            margin: 10px 0;
+            text-align: center;
+            font-weight: bold;
+            color: #666;
+        }
+        
+        .placeholder.large {
+            min-height: 200px;
+        }
+        
+        .placeholder.medium {
+            min-height: 100px;
+        }
+        
+        .placeholder.small {
+            min-height: 50px;
+        }
+        
+        .element-label {
+            background-color: #ffd700;
+            color: #1f4e79;
+            padding: 5px 10px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .nav-links li {
+            background-color: #ffd700;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #1f4e79;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="layout-container">
+        <!-- HEADER ELEMENT -->
+        <div class="layout-header">
+            <div class="element-label">HEADER ELEMENT</div>
+            <div class="placeholder medium">
+                <h1>Welcome to California</h1>
+                <p>The Golden State</p>
+            </div>
+        </div>
+        
+        <!-- NAV ELEMENT -->
+        <div class="layout-nav">
+            <div class="element-label">NAV ELEMENT</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Sacramento</a></li>
+                    <li><a href="#">Los Angeles</a></li>
+                    <li><a href="#">San Diego</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <!-- MAIN CONTENT AREA -->
+        <div class="layout-main">
+            <!-- SECTION ELEMENT -->
+            <div class="layout-section">
+                <div class="element-label">SECTION ELEMENT</div>
+                
+                <!-- Main content sections -->
+                <div class="placeholder large">
+                    <h2>About California</h2>
+                    <p>Main content area for state information, images, and key facts</p>
+                </div>
+                
+                <div class="placeholder large">
+                    <h2>Major Attractions</h2>
+                    <p>Content area for attractions list and highlights</p>
+                </div>
+                
+                <div class="placeholder large">
+                    <h2>City Comparison Table</h2>
+                    <p>Data table comparing Sacramento, Los Angeles, and San Diego</p>
+                </div>
+            </div>
+            
+            <!-- ASIDE ELEMENT -->
+            <div class="layout-aside">
+                <div class="element-label">ASIDE ELEMENT</div>
+                
+                <div class="placeholder medium">
+                    <h3>Quick Facts</h3>
+                    <p>Population: 39 million<br>
+                    Area: 163,696 sq mi<br>
+                    Capital: Sacramento</p>
+                </div>
+                
+                <div class="placeholder medium">
+                    <h3>Weather</h3>
+                    <p>Current conditions and forecast</p>
+                </div>
+                
+                <div class="placeholder medium">
+                    <h3>External Links</h3>
+                    <p>Links to ca.gov and other resources</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div style="margin-top: 20px; padding: 20px; background-color: white; border: 2px solid #333;">
+        <h2>Layout #1 - Home Page Design</h2>
+        <p><strong>Purpose:</strong> This layout serves as the template for the California website's home page.</p>
+        <p><strong>Semantic Elements Demonstrated:</strong></p>
+        <ul>
+            <li><strong>Header:</strong> Contains site title, tagline, and main branding</li>
+            <li><strong>Nav:</strong> Navigation menu linking to all pages (Home, Sacramento, Los Angeles, San Diego, Contact)</li>
+            <li><strong>Section:</strong> Main content area with state information, attractions, and city comparison</li>
+            <li><strong>Aside:</strong> Sidebar with quick facts, weather, and external links</li>
+        </ul>
+        <p><strong>Design Features:</strong> California color scheme (#1f4e79, #2c5aa0, #ffd700), responsive layout structure, clear content hierarchy</p>
+    </div>
+</body>
+</html>

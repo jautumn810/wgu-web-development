@@ -1,0 +1,11 @@
+{
+  "name": "california-layout-pdf-generator",
+  "version": "1.0.0",
+  "description": "Generate PDFs from California website layouts",
+  "scripts": {
+    "generate-pdfs": "node generate-pdfs.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  }
+}

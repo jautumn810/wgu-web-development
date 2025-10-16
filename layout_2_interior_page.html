@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout #2 - Interior Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .layout-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border: 2px solid #333;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .layout-header {
+            background-color: #1f4e79;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 3px solid #ffd700;
+        }
+        
+        .layout-nav {
+            background-color: #2c5aa0;
+            padding: 15px;
+            border-bottom: 2px solid #333;
+        }
+        
+        .layout-main {
+            display: flex;
+            min-height: 600px;
+        }
+        
+        .layout-section {
+            flex: 2;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-right: 2px solid #ddd;
+        }
+        
+        .layout-aside {
+            flex: 1;
+            padding: 20px;
+            background-color: #e8f4fd;
+        }
+        
+        .placeholder {
+            background-color: #ddd;
+            border: 2px dashed #666;
+            padding: 20px;
+            margin: 10px 0;
+            text-align: center;
+            font-weight: bold;
+            color: #666;
+        }
+        
+        .placeholder.large {
+            min-height: 200px;
+        }
+        
+        .placeholder.medium {
+            min-height: 100px;
+        }
+        
+        .placeholder.small {
+            min-height: 50px;
+        }
+        
+        .element-label {
+            background-color: #ffd700;
+            color: #1f4e79;
+            padding: 5px 10px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .nav-links li {
+            background-color: #ffd700;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #1f4e79;
+            font-weight: bold;
+        }
+        
+        .image-placeholder {
+            background-color: #e0e0e0;
+            border: 2px dashed #999;
+            padding: 40px;
+            margin: 10px;
+            text-align: center;
+            color: #666;
+            font-style: italic;
+        }
+        
+        .float-left {
+            float: left;
+            width: 200px;
+            margin-right: 20px;
+        }
+        
+        .float-right {
+            float: right;
+            width: 200px;
+            margin-left: 20px;
+        }
+        
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <div class="layout-container">
+        <!-- HEADER ELEMENT -->
+        <div class="layout-header">
+            <div class="element-label">HEADER ELEMENT</div>
+            <div class="placeholder medium">
+                <h1>Sacramento</h1>
+                <p>California's Capital City</p>
+            </div>
+        </div>
+        
+        <!-- NAV ELEMENT -->
+        <div class="layout-nav">
+            <div class="element-label">NAV ELEMENT</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Sacramento</a></li>
+                    <li><a href="#">Los Angeles</a></li>
+                    <li><a href="#">San Diego</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <!-- MAIN CONTENT AREA -->
+        <div class="layout-main">
+            <!-- SECTION ELEMENT -->
+            <div class="layout-section">
+                <div class="element-label">SECTION ELEMENT</div>
+                
+                <!-- City overview with image -->
+                <div class="placeholder large clearfix">
+                    <div class="image-placeholder float-left">City Image<br/>(300x200px)</div>
+                    <h2>About Sacramento</h2>
+                    <p>City description and overview content...</p>
+                </div>
+                
+                <!-- City facts -->
+                <div class="placeholder medium">
+                    <h2>City Facts</h2>
+                    <p>Population: ~525,000<br>
+                    Region: Northern California<br>
+                    Average Income: Below Average</p>
+                </div>
+                
+                <!-- History section -->
+                <div class="placeholder large">
+                    <h2>History</h2>
+                    <p>Historical information about the city's founding and development...</p>
+                </div>
+                
+                <!-- Attractions -->
+                <div class="placeholder medium">
+                    <h2>Major Attractions</h2>
+                    <p>List of attractions and points of interest...</p>
+                </div>
+                
+                <!-- Economy section with image -->
+                <div class="placeholder large clearfix">
+                    <h2>Economy</h2>
+                    <div class="image-placeholder float-right">Economy Image<br/>(Full Width)</div>
+                    <p>Economic information and industry details...</p>
+                </div>
+            </div>
+            
+            <!-- ASIDE ELEMENT -->
+            <div class="layout-aside">
+                <div class="element-label">ASIDE ELEMENT</div>
+                
+                <div class="placeholder medium">
+                    <h3>Quick Stats</h3>
+                    <p>Population: ~525,000<br>
+                    Founded: 1850<br>
+                    Area: 100 sq mi</p>
+                </div>
+                
+                <div class="placeholder medium">
+                    <h3>Weather</h3>
+                    <p>Average Temp: 61°F<br>
+                    Climate: Mediterranean</p>
+                </div>
+                
+                <div class="placeholder medium">
+                    <h3>Related Links</h3>
+                    <p>Links to city government and tourism sites</p>
+                </div>
+                
+                <div class="placeholder medium">
+                    <h3>Contact Info</h3>
+                    <p>City hall information and contact details</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div style="margin-top: 20px; padding: 20px; background-color: white; border: 2px solid #333;">
+        <h2>Layout #2 - Interior Page Design</h2>
+        <p><strong>Purpose:</strong> This layout serves as the template for interior pages (Sacramento, Los Angeles, San Diego).</p>
+        <p><strong>Semantic Elements Demonstrated:</strong></p>
+        <ul>
+            <li><strong>Header:</strong> Contains city name and tagline specific to each city</li>
+            <li><strong>Nav:</strong> Same navigation menu as home page for consistency</li>
+            <li><strong>Section:</strong> Main content area with city-specific information including demographics, history, attractions, and economy</li>
+            <li><strong>Aside:</strong> Sidebar with city statistics, weather, and related links</li>
+        </ul>
+        <p><strong>Design Features:</strong> Consistent California color scheme, image placement with float positioning, detailed city information layout, responsive structure</p>
+        <p><strong>Content Areas:</strong> City overview with image, demographics and facts, historical information, major attractions, economic details, and sidebar with quick stats and related information</p>
+    </div>
+</body>
+</html>
